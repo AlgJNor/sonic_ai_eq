@@ -1,0 +1,1 @@
+"""SonicAI EQ - Python/PyQt6 system-wide equalizer with real-time spectrum visualizer."""
